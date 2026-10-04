@@ -31,7 +31,7 @@ Type ```about:config``` in the addressbar, then add these:
 - ```network.protocol-handler.app.secondlife```, type ```string```, value ```/opt/firestorm-install/etc/handle_secondlifeprotocol.sh```
 - ```network.protocol-handler.expose.secondlife```, type ```boolean```, value ```true```
 
-Do the same for HOP urls:
+Do the same for HOP urls which are popular in OpenSim:
 - ```network.protocol-handler.external.hop```, type ```boolean```, value ```true```
 - ```network.protocol-handler.app.hop```, type ```string```, value ```/opt/firestorm-install/etc/handle_secondlifeprotocol.sh```
 - ```network.protocol-handler.expose.hop```, type ```boolean```, value ```true```
