@@ -4,7 +4,7 @@
 - File pickers on linux use (the inbuilt) FLTK instead of GTK2
 - File pickers on linux remember the last used folder; if that doesn't exist or isn't mounted, will default to your XDG home folder instead
 - File pickers on linux close after selecting a file or dir
-- Backported a fix from master for a problem that occurs in the latest official Firestorm 'Fix unnecessary duplicate AddGrid requests and AddGrid errors in OpenSim'
+- Cherry-picked a fix from upstream master for a problem that occurs on OpenSim 'Fix unnecessary duplicate AddGrid requests and AddGrid errors in OpenSim'
 
 # Windows anti-virus exclusions
 When these are not excluded, it may lead to reduced performance and even crashes:
