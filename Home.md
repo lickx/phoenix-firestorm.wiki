@@ -1,4 +1,4 @@
-# Features
+# Changes over official Firestorm
 - Reduce avatar bakes to 1024x1024 for faster viewer side baking (in OpenSimulator)
 - Option to use the default rear view camera while sitting down (great for people who use a custom/realistic camera)
 - File pickers on linux use (the inbuilt) FLTK instead of GTK2
