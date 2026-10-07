@@ -50,3 +50,10 @@ autobuild configure -A 64 -v -c ReleaseFS_open -- --fmodstudio --package --avx2 
 autobuild build -A 64 -c ReleaseFS_open --no-configure
 ```
 This configuration ensures gtk2 is not used at all.
+
+# Realistic camera
+This is the camera I personally use, tune to your own taste. Click camera icon topright, then the button 'Position' and you can fill these in. Then save as preset.
+```
+Camera offset: -2.000 / 0.000 / 0.100 (debug setting 'CameraOffsetRearView')
+Focus offset: 1.000 / 0.000 / 0.250 (debug setting 'FocusOffsetRearView')
+```
