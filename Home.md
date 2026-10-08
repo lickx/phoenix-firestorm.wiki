@@ -57,3 +57,4 @@ This is the camera I personally use, tune to your own taste. Click camera icon t
 Camera offset: -2.000 / 0.000 / 0.100 (debug setting 'CameraOffsetRearView')
 Focus offset: 1.000 / 0.000 / 0.250 (debug setting 'FocusOffsetRearView')
 ```
+Pretty much all creations with scripted sit targets (cars, beds, chairs etc) assume you use 'Default rear camera'. This causes undesired camera angles when you use a custom/realistic camera while sitting down, sometimes the camera will even go underground. Prevent this from happening with ticking the new option ```Use the default camera position while sitting on an object``` in ```Preferences->Move & View```.
