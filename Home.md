@@ -1,6 +1,6 @@
 # Changes over official Firestorm
 - Reduce avatar bakes to 1024x1024 for faster viewer side baking (in OpenSimulator)
-- Option to use the default rear view camera while sitting down (great for people who use a custom/realistic camera)
+- Option to use the default rear view camera while sat down (great for people who use a custom/realistic camera)
 - File pickers on linux use (the inbuilt) FLTK instead of GTK2
 - File pickers on linux remember the last used folder; if that doesn't exist or isn't mounted, will default to your XDG home folder instead
 - File pickers on linux close after selecting a file or dir
