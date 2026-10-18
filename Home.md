@@ -25,13 +25,13 @@ When these are not excluded, it may lead to reduced performance and even crashes
 - Remove installation folder ```rm -R Phoenix-FirestormOS``` (```<tab>``` followed by ```<enter>```)
 - Remove the installation archive ```rm Phoenix-FirestormOS*.xz```
 
-# Open SLURLs in Firestorm from Firefox on Linux
+# Open SLURLs from Firefox web-browser on Linux
 Type ```about:config``` in the addressbar, then add these:
 - ```network.protocol-handler.external.secondlife```, type ```boolean```, value ```true```
 - ```network.protocol-handler.app.secondlife```, type ```string```, value ```/opt/firestorm-install/etc/handle_secondlifeprotocol.sh```
 - ```network.protocol-handler.expose.secondlife```, type ```boolean```, value ```true```
 
-Do the same for HOP urls which are popular in OpenSim:
+Do the same for HOP URLs which are popular in OpenSim:
 - ```network.protocol-handler.external.hop```, type ```boolean```, value ```true```
 - ```network.protocol-handler.app.hop```, type ```string```, value ```/opt/firestorm-install/etc/handle_secondlifeprotocol.sh```
 - ```network.protocol-handler.expose.hop```, type ```boolean```, value ```true```
