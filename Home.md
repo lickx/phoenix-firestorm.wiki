@@ -4,7 +4,7 @@
 - File pickers on linux use (the inbuilt) FLTK instead of GTK2
 - File pickers on linux remember the last used folder; if that doesn't exist or isn't mounted, it will default to your linux home folder instead
 - File pickers on linux close after selecting a file or dir
-- Cherry-picked a fix from upstream master for a problem that occurs on OpenSim 'Fix unnecessary duplicate AddGrid requests and AddGrid errors in OpenSim'
+
 
 # Windows anti-virus exclusions
 When these are not excluded, it may lead to reduced performance and even crashes:
@@ -41,11 +41,11 @@ After you added the protocols, they will be listed in the settings: ```Firefox S
 The first time you click an SLURL, Firefox may ask whether you want to always use ```handle_secondlifeprotocol.sh``` to open SLURLS. Click ```Always```.
 
 # Compile instructions linux
-First setup a python venv for autobuild according to the docs, and any other dependencies such as fmod. Be sure to compile with gcc 13, it won't compile with a newer gcc (you can have multiple versions of gcc installed).
+First setup a python venv for autobuild according to the docs, and any other dependencies such as fmod. Be sure to compile with gcc 13 or 14, it won't compile with a newer gcc (you can have multiple versions of gcc installed).
 ```
 source ../venv-firestorm/bin/activate
-export CC=/usr/bin/gcc-13
-export CXX=/usr/bin/g++-13
+export CC=/usr/bin/gcc-14
+export CXX=/usr/bin/g++-14
 autobuild configure -A 64 -v -c ReleaseFS_open -- --fmodstudio --package --avx2 --chan lickx -DLL_TESTS:BOOL=FALSE -DUSE_OPENAL:BOOL=FALSE -DUSE_SDL1:BOOL=FALSE
 autobuild build -A 64 -c ReleaseFS_open --no-configure
 ```
