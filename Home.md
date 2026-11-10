@@ -46,6 +46,7 @@ First setup a python venv for autobuild according to the docs, and any other dep
 source ../venv-firestorm/bin/activate
 export CC=/usr/bin/gcc-14
 export CXX=/usr/bin/g++-14
+export AUTOBUILD_CONFIG_FILE=my_autobuild.xml
 autobuild configure -A 64 -v -c ReleaseFS_open -- --fmodstudio --package --avx2 --chan lickx -DLL_TESTS:BOOL=FALSE -DUSE_OPENAL:BOOL=FALSE -DUSE_SDL1:BOOL=FALSE
 autobuild build -A 64 -c ReleaseFS_open --no-configure
 ```
