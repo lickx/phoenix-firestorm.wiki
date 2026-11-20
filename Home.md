@@ -59,3 +59,15 @@ Camera offset: -2.000 / 0.000 / 0.100 (debug setting 'CameraOffsetRearView')
 Focus offset: 1.000 / 0.000 / 0.250 (debug setting 'FocusOffsetRearView')
 ```
 Pretty much all creations with scripted sit targets (cars, beds, chairs etc) assume you use 'Default rear camera'. This causes undesired camera angles when you use a custom/realistic camera while sitting down, sometimes the camera will even go underground. Prevent this from happening with ticking the new option ```Use the default camera position while sitting on an object``` in ```Preferences->Move & View```.
+
+# Vivox in Linux
+Vivox is only available for OpenSim, SL uses webrtc and should work out of the box. Some OpenSim grids are now migrating to webrtc.
+```
+sudo dpkg add architecture i386
+apt install lib32z1 libidn12:i386 libuuid1:i386 libsndfile1:i386 libstdc++6:i386 libortp9:i386 libortp-dev:i386 libpulse0:i386
+cd /usr/lib/i386-linux-gnu
+sudo ln -s libidn.so.12 libidn.so.11
+cd /opt/firestorm-install/bin
+ldd SLVoice
+(confirm it doesn't print 'not found', then restart Firestorm)
+```
