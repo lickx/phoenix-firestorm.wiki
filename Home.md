@@ -69,5 +69,5 @@ cd /usr/lib/i386-linux-gnu
 sudo ln -s libidn.so.12 libidn.so.11
 cd /opt/firestorm-install/bin
 ldd SLVoice
-(confirm it doesn't print 'not found', then restart Firestorm)
 ```
+Confirm the ```ldd``` command doesn't print any 'not found', then restart Firestorm
