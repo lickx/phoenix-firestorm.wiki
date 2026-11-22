@@ -64,7 +64,7 @@ Pretty much all creations with scripted sit targets (cars, beds, chairs etc) ass
 Vivox is only available for OpenSim, SL uses webrtc and should work out of the box. Some OpenSim grids are now migrating to webrtc.
 ```
 sudo dpkg add architecture i386
-apt install lib32z1 libidn12:i386 libuuid1:i386 libsndfile1:i386 libstdc++6:i386 libortp9:i386 libortp-dev:i386 libpulse0:i386
+sudo apt install lib32z1 libidn12:i386 libuuid1:i386 libsndfile1:i386 libstdc++6:i386 libortp9:i386 libortp-dev:i386 libpulse0:i386
 cd /usr/lib/i386-linux-gnu
 sudo ln -s libidn.so.12 libidn.so.11
 cd /opt/firestorm-install/bin
