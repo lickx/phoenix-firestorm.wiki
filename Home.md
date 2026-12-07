@@ -4,6 +4,7 @@
 - File pickers on linux use (the inbuilt) FLTK instead of GTK2
 - File pickers on linux remember the last used folder; if that doesn't exist or isn't mounted, it will default to your linux home folder instead
 - File pickers on linux close after selecting a file or dir
+- Supports real waves on DreamGrid and recent OpenSim master
 
 
 # Windows anti-virus exclusions
