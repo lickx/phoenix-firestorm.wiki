@@ -1,3 +1,6 @@
+# Next version
+- Filepickers will use the new upstream code, which uses XDG Desktop Portals through libsdl3. When a filepicker is open, this won't block the mainthread so you can't be forced logged out by the simulator due to timeout by not picking a file/dir in time. Another nice thing is, it uses whatever widget toolkit (ie. GTK, QT etc) you installed as desktop portal.
+
 # Changes over official Firestorm
 - Reduce avatar bakes to 1024x1024 for faster viewer side baking (in OpenSimulator)
 - Option to use the default rear view camera while sat down (great for people who use a custom/realistic camera)
